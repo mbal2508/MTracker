@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "769783432330",
+    "project_id": "mtracker-e7181",
+    "storage_bucket": "mtracker-e7181.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769783432330:android:fd603b5a515a51b3bad973",
+        "android_client_info": {
+          "package_name": "com.example.mtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-buU1WVUum0XHdDecbOiG54b-8T2aSKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:769783432330:android:b19bc5a46d881cd1bad973",
+        "android_client_info": {
+          "package_name": "com.jembar.mtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-buU1WVUum0XHdDecbOiG54b-8T2aSKQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
